@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>João Guilherme - Portfolio</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js"></script>
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <div id="home">
+      <div class="profile_name">
+        João Guilherme
+        <div class="contact_info">
+          <img src="html_finalprojimages/envelope.png" alt="https://icons8.com/icon/124377/circled-envelope" />
+          adm,joaoguilherme@gmail.com
+        </div>
+        <div style="clear:both;"></div>
+        <div class="contact_info">
+          <img src="html_finalprojimages/phone.png" alt="https://icons8.com/icon/124377/circled-envelope" />
+          +55 13 98174-3715
+
+        </div>
+      </div>
+      <div class="topdiv">
+        <a class="topmenu" href="#about-me">About Me</a>
+        <!-- Add the links for Skills, Projects and Recommendation here -->
+        <a class="topmenu" href="#skills">Skills</a>
+        <a class="topmenu" href="#skills">Projects</a>
+        <a class="topmenu" href="#skills">Recomendations</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Me -->
+  <section id="about-me" class="container">
+    <div>
+      <img src="./html_finalprojimages/profile_picture.jpeg" class="profile_image" />
+    </div>
+
+    <div>
+      <h1>
+        Hi, I'm João Guilherme <img src="html_finalprojimages/waving-hand.png" width="60px" />
+      </h1>
+      <p>Career shifter with a solid background in public management and a strategic mindset now fully focused on the
+        tech industry. I'm driven by curiosity, autonomy, and a constant desire to learn and solve problems in a
+        practical way. Passionate about technology, I’m fascinated by its endless possibilities and currently seeking my
+        first professional opportunity in the field.</p>
+      <p><strong>What defines me?</strong></p>
+      <p>
+      <ul>
+        <li>Analytical thinking and solution-oriented mindset</li>
+        <li>Quick learner of new technologies and programming languages</li>
+        <li>Clear communication, collaboration, and resilience</li>
+        <li>Product mindset and attention to user experience</li>
+        <li>I see every new situation as a chance to grow</li>
+        <li>Always learning, always evolving</li>
+      </ul>
+      </p>
+
+      <p><strong>What am I looking for?</strong></p>
+
+      <p>A position as a Software Developer or related role, where I can contribute to innovative projects in collaborative
+      environments with continuous learning opportunities. I’m especially interested in multicultural teams and remote
+      roles (or opportunities in Europe).</p>
+      
+        <p>In transition, but with a strong foundation to build and thrive.</p>
+    
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div style="clear:both;"></div>
+
+    <div class="all_skills">
+      <div class="skill">
+        <img src="html_finalprojimages/html5.png" />
+        <img src="html_finalprojimages/js.jpeg" alt="">
+        <img src="html_finalprojimages/CSS3.png" alt="">
+        <h6>HTML, CSS and Javascript</h6>
+        <p>5 years experience</p>
+      </div>
+
+      <!-- Add more skills here -->
+       <div class="skill">
+        <img src="html_finalprojimages/python.png" />
+        <h6>Python</h6>
+        <p>5 years experience</p>
+      </div>
+
+      <div class="skill">
+        <img src="html_finalprojimages/flask.png" />
+        <h6>Flask</h6>
+        <p>3 years experience</p>
+      </div>
+
+      <div class="skill">
+        <img src="html_finalprojimages/sql.png" />
+        <h6>SQL</h6>
+        <p>3 years experience</p>
+      </div>
+
+      <div class="skill">
+        <img src="html_finalprojimages/git.png" />
+        <h6>Git</h6>
+        <p>3 years experience</p>
+      </div>
+
+      <div class="skill">
+        <img src="html_finalprojimages/react.png" />
+        <h6>React</h6>
+        <p>1 year experience</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects" id="projects">
+    <h2>
+      Projects
+    </h2>
+    <div style="clear:both;"></div>
+
+    <div id="projects-container" class="projects-container">
+      <div class="project-card">
+        <h3>Personal Finances Manager</h3>
+        <p>Finanças is a web application for personal finance management built with Flask. It allows users to log transactions, manage bank accounts, categorize expenses, and view financial data through an intuitive dashboard.</p>
+        <p>Key features:</p>
+        <ul>
+          <li>User authentication (sign up, login, logout)</li>
+          <li>Dashboard with financial overview and charts</li>
+          <li>Create, edit, and delete transactions</li>
+          <li>Bank account management</li>
+          <li>Scheduled and confirmed transactions</li>
+          <li>Responsive interface with custom CSS</li>
+          <li>Data stored using SQLite database</li>
+        </ul>
+        <a href="https://github.com/JoaoGuilhermeTP/Financas">Github link</a>
+      </div>
+      <hr>
+      <div class="project-card">
+        <h3>Academic Social Network</h3>
+        <p>Fatex is a Flask‑based web platform designed for academic community engagement, enabling faculty, students, and administrators to connect and collaborate.</p>
+        <p>Key features:</p>
+        <ul>
+          <li>User authentication and role-based access control</li>
+          <li>Profile creation, posting, commenting, and inter-user messaging</li>
+          <li>Responsive UI built with Bootstrap, HTML/CSS, and JavaScript</li>
+          <li>Real‑time updates and dynamic content rendering</li>
+          <li>SQLite storage using Flask‑SQLAlchemy and secure form handling with Flask‑WTF</li>
+        </ul>
+        <a href="https://github.com/JoaoGuilhermeTP/fatex">Github link</a>
+      </div>
+      <hr>
+      <div class="project-card">
+        <h3>Kanban Board App</h3>
+        <p>This is a react based project for a kanban board app</p>
+        <p>Key features:</p>
+        <ul>
+          <li>Add, edit, and delete tasks</li>
+          <li>Organize tasks by status</li>
+        </ul>
+        <a href="https://github.com/JoaoGuilhermeTP/Kanban-Board-App">Github link</a>
+      </div>
+    </div>
+  </section>
+  <div style="clear:both;"></div>
+
+  <!-- Recommendations -->
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <div style="clear:both;"></div>
+    <div class="all_recommendations" id="all_recommendations">
+      <div class="recommendation">
+        <span>&#8220;</span>
+        Jane is a very quick learner and quickly grasps key concepts of Web development.
+        She got a great attitude & she is an excellent team player.
+        She has a curious mind and asks the right question.
+        She takes initiative within a team and has potentials to lead the team.
+        <span>&#8221;</span>
+      </div>
+      <div class="recommendation">
+        <span>&#8220;</span>
+        Working with Jane has been an awesome experience.
+        She is highly knowledgable and always goes the extra step to make sure everything is right.
+        For any future projects that need her expertise I would definitely want to work with her again.
+        <span>&#8221;</span>
+      </div>
+      <div class="recommendation">
+        <span>&#8220;</span>
+        I had worked along with Jane during the initial phase of our venture which needed Web development.
+        She is a committed resource who has in depth knowledge about the domain.
+        She will be an asset for any organisation!
+        <span>&#8221;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recommendation Form -->
+  <section id="contact">
+    <div class="flex_center">
+      <fieldset>
+        <legend class="introduction">Leave a Recommendation</legend>
+        <input type="text" placeholder="Name (Optional)"> <br />
+        <textarea id="new_recommendation" cols="500" rows="10" placeholder="Message"></textarea>
+        <div class="flex_center">
+          <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
+        </div>
+      </fieldset>
+    </div>
+  </section>
+
+  <div class="iconbutton">
+    <a href="#home">
+      <!--Add the code here for the logo to appear and the icon to be actionable-->
+    </a>
+  </div>
+
+  <div class="popup" id="popup" class="flex_center">
+    <img src="html_finalprojimages/checkmark--outline.svg" />
+    <h3><!-- Add appropriate text here--></h3>
+    <button onclick="showPopup(false)">Ok</button>
+  </div>
+</body>
+
+</html>
